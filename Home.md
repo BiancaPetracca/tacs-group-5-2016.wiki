@@ -1,3 +1,3 @@
-Documentation available on docs/ 
+Documentation available @ docs/ 
 
 This web app is available @ marvellator-marvellator2016.rhcloud.com
